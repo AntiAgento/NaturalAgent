@@ -1,0 +1,11 @@
+.env
+.env.*
+*.local
+*.local.*
+.local/
+private/
+__pycache__/
+.venv/
+.DS_Store
+.idea/
+.vscode/
